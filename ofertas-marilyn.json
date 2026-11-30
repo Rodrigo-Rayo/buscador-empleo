@@ -650,7 +650,8 @@
     "ubicacion": "No especificada",
     "enlace": "https://www.linkedin.com/jobs/view/4492978687/",
     "portal": "linkedin",
-    "fechaGuardado": "2026-11-25T15:04:34.397Z"
+    "fechaGuardado": "2026-11-25T15:04:34.397Z",
+    "fechaPublicacion": "2026-11-26"
   },
   {
     "id": "4494031433",
@@ -760,8 +761,8 @@
     "ubicacion": "Valencia/València",
     "enlace": "https://www.linkedin.com/jobs/view/4493092995/",
     "portal": "linkedin",
-    "fechaPublicacion": "2026-11-26",
-    "fechaGuardado": "2026-11-27T14:28:39.953Z"
+    "fechaGuardado": "2026-11-27T14:28:39.953Z",
+    "fechaPublicacion": "2026-11-26"
   },
   {
     "id": "4493750996",
@@ -770,8 +771,8 @@
     "ubicacion": "No especificada",
     "enlace": "https://www.linkedin.com/jobs/view/4493750996/",
     "portal": "linkedin",
-    "fechaPublicacion": "2026-11-23",
-    "fechaGuardado": "2026-11-27T14:28:39.953Z"
+    "fechaGuardado": "2026-11-27T14:28:39.953Z",
+    "fechaPublicacion": "2026-11-23"
   },
   {
     "id": "4443367542",
@@ -834,8 +835,8 @@
     "ubicacion": "Madrid",
     "enlace": "https://www.infojobs.net/madrid/psicologo-educativo-sede-central/of-id2af210fad47d2960d766e67842c09",
     "portal": "infojobs",
-    "fechaPublicacion": "2026-11-24",
-    "fechaGuardado": "2026-11-27T14:28:39.953Z"
+    "fechaGuardado": "2026-11-27T14:28:39.953Z",
+    "fechaPublicacion": "2026-11-24"
   },
   {
     "id": "indeed:6386ebd00023a9c6",
@@ -844,8 +845,8 @@
     "ubicacion": "No especificada",
     "enlace": "https://es.indeed.com/viewjob?jk=6386ebd00023a9c6",
     "portal": "indeed",
-    "fechaPublicacion": "2026-11-24",
-    "fechaGuardado": "2026-11-27T14:28:39.953Z"
+    "fechaGuardado": "2026-11-27T14:28:39.953Z",
+    "fechaPublicacion": "2026-11-24"
   },
   {
     "id": "4495042649",
@@ -854,8 +855,8 @@
     "ubicacion": "Valencia/València",
     "enlace": "https://www.linkedin.com/jobs/view/4495042649/",
     "portal": "linkedin",
-    "fechaPublicacion": "2026-11-26",
-    "fechaGuardado": "2026-11-27T14:28:39.953Z"
+    "fechaGuardado": "2026-11-27T14:28:39.953Z",
+    "fechaPublicacion": "2026-11-26"
   },
   {
     "id": "4495049523",
@@ -864,8 +865,8 @@
     "ubicacion": "Valencia/València",
     "enlace": "https://www.linkedin.com/jobs/view/4495049523/",
     "portal": "linkedin",
-    "fechaPublicacion": "2026-11-26",
-    "fechaGuardado": "2026-11-27T14:28:39.953Z"
+    "fechaGuardado": "2026-11-27T14:28:39.953Z",
+    "fechaPublicacion": "2026-11-26"
   },
   {
     "id": "4491304417",
@@ -874,8 +875,8 @@
     "ubicacion": "Madrid",
     "enlace": "https://www.linkedin.com/jobs/view/4491304417/",
     "portal": "linkedin",
-    "fechaPublicacion": "2026-11-26",
-    "fechaGuardado": "2026-11-27T14:28:39.953Z"
+    "fechaGuardado": "2026-11-27T14:28:39.953Z",
+    "fechaPublicacion": "2026-11-26"
   },
   {
     "id": "4494926690",
@@ -884,8 +885,8 @@
     "ubicacion": "Madrid",
     "enlace": "https://www.linkedin.com/jobs/view/4494926690/",
     "portal": "linkedin",
-    "fechaPublicacion": "2026-11-25",
-    "fechaGuardado": "2026-11-27T14:28:39.953Z"
+    "fechaGuardado": "2026-11-27T14:28:39.953Z",
+    "fechaPublicacion": "2026-11-25"
   },
   {
     "id": "indeed:4c5c0ffb48a23c73",
@@ -894,8 +895,8 @@
     "ubicacion": "España",
     "enlace": "https://es.indeed.com/viewjob?jk=4c5c0ffb48a23c73",
     "portal": "indeed",
-    "fechaPublicacion": "2026-11-24",
-    "fechaGuardado": "2026-11-27T14:28:39.953Z"
+    "fechaGuardado": "2026-11-27T14:28:39.953Z",
+    "fechaPublicacion": "2026-11-24"
   },
   {
     "id": "4495506350",
@@ -904,8 +905,8 @@
     "ubicacion": "Remoto",
     "enlace": "https://www.linkedin.com/jobs/view/4495506350/",
     "portal": "linkedin",
-    "fechaPublicacion": "2026-11-26",
-    "fechaGuardado": "2026-11-27T14:28:39.953Z"
+    "fechaGuardado": "2026-11-27T14:28:39.953Z",
+    "fechaPublicacion": "2026-11-26"
   },
   {
     "id": "infojobs:edbc96bab8495a9c268c16d355cd1f",
@@ -914,7 +915,167 @@
     "ubicacion": "Madrid",
     "enlace": "https://www.infojobs.net/madrid/tecnico-seleccion-perfil-taller-postventa-automocion/of-iedbc96bab8495a9c268c16d355cd1f",
     "portal": "infojobs",
+    "fechaGuardado": "2026-11-27T14:28:39.953Z",
+    "fechaPublicacion": "2026-11-26"
+  },
+  {
+    "id": "4494902579",
+    "titulo": "Product Specialist Medical Devices",
+    "empresa": "Talent Search People",
+    "ubicacion": "Madrid",
+    "enlace": "https://www.linkedin.com/jobs/view/4494902579/",
+    "portal": "linkedin",
+    "fechaPublicacion": "2026-11-25",
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
+  },
+  {
+    "id": "4495597265",
+    "titulo": "Psicólogo A Para Hogares De Protección – Delegación Madrid",
+    "empresa": "Asociación Nuevo Futuro",
+    "ubicacion": "Madrid",
+    "enlace": "https://www.linkedin.com/jobs/view/4495597265/",
+    "portal": "linkedin",
+    "fechaPublicacion": "2026-11-27",
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
+  },
+  {
+    "id": "4495502424",
+    "titulo": "Responsable Punto De Encuentro Familiar 4 Años De Experiencia En Pef",
+    "empresa": "Asociación Centro Trama",
+    "ubicacion": "Madrid",
+    "enlace": "https://www.linkedin.com/jobs/view/4495502424/",
+    "portal": "linkedin",
     "fechaPublicacion": "2026-11-26",
-    "fechaGuardado": "2026-11-27T14:28:39.953Z"
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
+  },
+  {
+    "id": "infojobs:19519506c8488387dea2ab17e0b953",
+    "titulo": "Trabajador-a Social Victimas Violencia de Género .",
+    "empresa": "Desconocida",
+    "ubicacion": "Madrid",
+    "enlace": "https://www.infojobs.net/madrid/trabajador-social-victimas-violencia-genero-.-jornada-completa/of-i19519506c8488387dea2ab17e0b953",
+    "portal": "infojobs",
+    "fechaPublicacion": "2026-11-27",
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
+  },
+  {
+    "id": "infojobs:0e4afac48b44508059cf9f05cca10f",
+    "titulo": "Integrador/a Social Victimas Violencia de Género",
+    "empresa": "ASISPA",
+    "ubicacion": "Madrid",
+    "enlace": "https://www.infojobs.net/madrid/integrador-social-victimas-violencia-genero-jornada-completa-indefinido/of-i0e4afac48b44508059cf9f05cca10f",
+    "portal": "infojobs",
+    "fechaPublicacion": "2026-11-27",
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
+  },
+  {
+    "id": "infojobs:e084dd6ccd4ad8b60494d8a217406e",
+    "titulo": "Psicólogo-a Victimas Violencia de Género (Jornada",
+    "empresa": "ASISPA",
+    "ubicacion": "Madrid",
+    "enlace": "https://www.infojobs.net/madrid/psicologo-victimas-violencia-genero-jornada-completa-lunes-viernes/of-ie084dd6ccd4ad8b60494d8a217406e",
+    "portal": "infojobs",
+    "fechaPublicacion": "2026-11-26",
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
+  },
+  {
+    "id": "indeed:67dbbf0ffa1c2e5c",
+    "titulo": "Psicólogo/a infantil Centro de acogida Mujeres",
+    "empresa": "Desconocida",
+    "ubicacion": "No especificada",
+    "enlace": "https://es.indeed.com/viewjob?jk=67dbbf0ffa1c2e5c",
+    "portal": "indeed",
+    "fechaPublicacion": "2026-11-25",
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
+  },
+  {
+    "id": "4495029414",
+    "titulo": "Técnico/a Superior en Animación Sociocultural (TASOC)",
+    "empresa": "Sequoia Pro",
+    "ubicacion": "Remoto",
+    "enlace": "https://www.linkedin.com/jobs/view/4495029414/",
+    "portal": "linkedin",
+    "fechaPublicacion": "2026-11-26",
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
+  },
+  {
+    "id": "4495814410",
+    "titulo": "Centro de Atención Temprana Conmigo - Psicólogo/a",
+    "empresa": "Centro De Atención Temprana Conmigo",
+    "ubicacion": "Madrid",
+    "enlace": "https://www.linkedin.com/jobs/view/4495814410/",
+    "portal": "linkedin",
+    "fechaPublicacion": "2026-11-27",
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
+  },
+  {
+    "id": "indeed:38b19c94f24b42f1",
+    "titulo": "Psicóloga/o - turno de noche",
+    "empresa": "Desconocida",
+    "ubicacion": "Madrid",
+    "enlace": "https://es.indeed.com/viewjob?jk=38b19c94f24b42f1",
+    "portal": "indeed",
+    "fechaPublicacion": "2026-11-28",
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
+  },
+  {
+    "id": "indeed:f6cc9ae5f2c1b622",
+    "titulo": "Senior Java Backend Developer",
+    "empresa": "Desconocida",
+    "ubicacion": "León",
+    "enlace": "https://es.indeed.com/viewjob?jk=f6cc9ae5f2c1b622",
+    "portal": "indeed",
+    "fechaPublicacion": "2026-11-27",
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
+  },
+  {
+    "id": "4495028752",
+    "titulo": "Técnico De Selección 100% Remoto Valencia Régimen Autonomo",
+    "empresa": "Veterinary St",
+    "ubicacion": "Remoto",
+    "enlace": "https://www.linkedin.com/jobs/view/4495028752/",
+    "portal": "linkedin",
+    "fechaPublicacion": "2026-11-26",
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
+  },
+  {
+    "id": "4494112542",
+    "titulo": "Técnico/a de Selección y Gestión (Media Jornada)",
+    "empresa": "Temps",
+    "ubicacion": "Madrid",
+    "enlace": "https://www.linkedin.com/jobs/view/4494112542/",
+    "portal": "linkedin",
+    "fechaPublicacion": "2026-11-24",
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
+  },
+  {
+    "id": "indeed:a5a19510d1edcd78",
+    "titulo": "Senior Programmer – Experto Técnico SISnet",
+    "empresa": "Desconocida",
+    "ubicacion": "No especificada",
+    "enlace": "https://es.indeed.com/viewjob?jk=a5a19510d1edcd78",
+    "portal": "indeed",
+    "fechaPublicacion": "2026-11-30",
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
+  },
+  {
+    "id": "4493892962",
+    "titulo": "Consultor/a de selección de personal",
+    "empresa": "Michael Page",
+    "ubicacion": "Remoto",
+    "enlace": "https://www.linkedin.com/jobs/view/4493892962/",
+    "portal": "linkedin",
+    "fechaPublicacion": "2026-11-27",
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
+  },
+  {
+    "id": "4496068603",
+    "titulo": "tecnico de formacion y gestion Fundae",
+    "empresa": "Hds Formación",
+    "ubicacion": "Madrid y alrededores",
+    "enlace": "https://www.linkedin.com/jobs/view/4496068603/",
+    "portal": "linkedin",
+    "fechaPublicacion": "2026-11-29",
+    "fechaGuardado": "2026-11-30T16:18:43.958Z"
   }
 ]
