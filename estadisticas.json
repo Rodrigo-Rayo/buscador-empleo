@@ -839,16 +839,16 @@
   },
   "marilyn": {
     "linkedin | sexólogo": {
-      "busquedas": 5,
+      "busquedas": 6,
       "resultados": 3,
       "exclusivas": 2,
       "nuevas": 3
     },
     "linkedin | sexología": {
-      "busquedas": 5,
-      "resultados": 5,
-      "exclusivas": 3,
-      "nuevas": 2
+      "busquedas": 6,
+      "resultados": 8,
+      "exclusivas": 6,
+      "nuevas": 4
     },
     "hacesfalta | sexología": {
       "busquedas": 1,
@@ -857,16 +857,16 @@
       "nuevas": 0
     },
     "linkedin | terapia sexual": {
-      "busquedas": 5,
+      "busquedas": 6,
       "resultados": 7,
       "exclusivas": 3,
       "nuevas": 3
     },
     "linkedin | salud sexual": {
-      "busquedas": 5,
-      "resultados": 6,
-      "exclusivas": 5,
-      "nuevas": 3
+      "busquedas": 6,
+      "resultados": 9,
+      "exclusivas": 7,
+      "nuevas": 6
     },
     "hacesfalta | VIH": {
       "busquedas": 1,
@@ -881,7 +881,7 @@
       "nuevas": 1
     },
     "linkedin | violencia sexual": {
-      "busquedas": 5,
+      "busquedas": 6,
       "resultados": 19,
       "exclusivas": 9,
       "nuevas": 13
@@ -893,22 +893,22 @@
       "nuevas": 0
     },
     "linkedin | violencia de género": {
-      "busquedas": 5,
-      "resultados": 12,
-      "exclusivas": 3,
-      "nuevas": 2
+      "busquedas": 6,
+      "resultados": 15,
+      "exclusivas": 6,
+      "nuevas": 4
     },
     "infojobs | violencia de género": {
-      "busquedas": 5,
+      "busquedas": 6,
       "resultados": 7,
       "exclusivas": 7,
       "nuevas": 7
     },
     "indeed | violencia de género": {
-      "busquedas": 5,
-      "resultados": 3,
-      "exclusivas": 2,
-      "nuevas": 3
+      "busquedas": 6,
+      "resultados": 4,
+      "exclusivas": 3,
+      "nuevas": 4
     },
     "hacesfalta | violencia de género": {
       "busquedas": 1,
@@ -917,22 +917,22 @@
       "nuevas": 1
     },
     "linkedin | agente de igualdad": {
-      "busquedas": 5,
+      "busquedas": 6,
       "resultados": 11,
       "exclusivas": 11,
       "nuevas": 9
     },
     "linkedin | psicólogo": {
-      "busquedas": 5,
-      "resultados": 12,
-      "exclusivas": 7,
-      "nuevas": 7
+      "busquedas": 6,
+      "resultados": 15,
+      "exclusivas": 9,
+      "nuevas": 9
     },
     "indeed | psicólogo": {
-      "busquedas": 5,
-      "resultados": 8,
-      "exclusivas": 7,
-      "nuevas": 7
+      "busquedas": 6,
+      "resultados": 9,
+      "exclusivas": 8,
+      "nuevas": 8
     },
     "hacesfalta | psicólogo": {
       "busquedas": 1,
@@ -941,40 +941,40 @@
       "nuevas": 3
     },
     "linkedin | técnico de selección": {
-      "busquedas": 5,
-      "resultados": 11,
-      "exclusivas": 11,
-      "nuevas": 7
+      "busquedas": 6,
+      "resultados": 14,
+      "exclusivas": 14,
+      "nuevas": 9
     },
     "infojobs | técnico de selección": {
-      "busquedas": 5,
-      "resultados": 4,
-      "exclusivas": 4,
-      "nuevas": 4
+      "busquedas": 6,
+      "resultados": 6,
+      "exclusivas": 6,
+      "nuevas": 6
     },
     "indeed | técnico de selección": {
-      "busquedas": 5,
-      "resultados": 5,
-      "exclusivas": 5,
-      "nuevas": 4
+      "busquedas": 6,
+      "resultados": 8,
+      "exclusivas": 8,
+      "nuevas": 6
     },
     "linkedin | consultor de selección": {
-      "busquedas": 5,
-      "resultados": 13,
-      "exclusivas": 13,
-      "nuevas": 8
+      "busquedas": 6,
+      "resultados": 16,
+      "exclusivas": 16,
+      "nuevas": 11
     },
     "linkedin | técnico de formación": {
-      "busquedas": 4,
-      "resultados": 5,
-      "exclusivas": 5,
+      "busquedas": 5,
+      "resultados": 6,
+      "exclusivas": 6,
       "nuevas": 4
     },
     "hacesfalta_madrid | listado": {
-      "busquedas": 4,
-      "resultados": 15,
-      "exclusivas": 15,
-      "nuevas": 15
+      "busquedas": 5,
+      "resultados": 17,
+      "exclusivas": 17,
+      "nuevas": 17
     }
   }
 }
