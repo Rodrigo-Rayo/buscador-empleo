@@ -1447,8 +1447,8 @@
     "ubicacion": "Madrid",
     "enlace": "https://www.linkedin.com/jobs/view/4498565609/",
     "portal": "linkedin",
-    "fechaPublicacion": "2026-12-04",
-    "fechaGuardado": "2026-12-07T16:27:26.404Z"
+    "fechaGuardado": "2026-12-07T16:27:26.404Z",
+    "fechaPublicacion": "2026-12-04"
   },
   {
     "id": "4495711813",
@@ -1457,8 +1457,8 @@
     "ubicacion": "Madrid",
     "enlace": "https://www.linkedin.com/jobs/view/4495711813/",
     "portal": "linkedin",
-    "fechaPublicacion": "2026-12-03",
-    "fechaGuardado": "2026-12-07T16:27:26.404Z"
+    "fechaGuardado": "2026-12-07T16:27:26.404Z",
+    "fechaPublicacion": "2026-12-03"
   },
   {
     "id": "indeed:02c69820d93507b0",
@@ -1467,8 +1467,8 @@
     "ubicacion": "No especificada",
     "enlace": "https://es.indeed.com/viewjob?jk=02c69820d93507b0",
     "portal": "indeed",
-    "fechaPublicacion": "2026-12-01",
-    "fechaGuardado": "2026-12-07T16:27:26.404Z"
+    "fechaGuardado": "2026-12-07T16:27:26.404Z",
+    "fechaPublicacion": "2026-12-01"
   },
   {
     "id": "infojobs:522206e5254e328cab3a19bf574937",
@@ -1477,8 +1477,8 @@
     "ubicacion": "Madrid",
     "enlace": "https://www.infojobs.net/madrid/tecnico-seleccion-junior/of-i522206e5254e328cab3a19bf574937",
     "portal": "infojobs",
-    "fechaPublicacion": "2026-12-03",
-    "fechaGuardado": "2026-12-07T16:27:26.404Z"
+    "fechaGuardado": "2026-12-07T16:27:26.404Z",
+    "fechaPublicacion": "2026-12-03"
   },
   {
     "id": "infojobs:f4a4bfc5044ce8b8858a63da74d307",
@@ -1487,8 +1487,8 @@
     "ubicacion": "Madrid",
     "enlace": "https://www.infojobs.net/madrid/tecnico-laboral/of-if4a4bfc5044ce8b8858a63da74d307",
     "portal": "infojobs",
-    "fechaPublicacion": "2026-12-03",
-    "fechaGuardado": "2026-12-07T16:27:26.404Z"
+    "fechaGuardado": "2026-12-07T16:27:26.404Z",
+    "fechaPublicacion": "2026-12-03"
   },
   {
     "id": "indeed:a3c1079689959945",
@@ -1497,7 +1497,98 @@
     "ubicacion": "Madrid",
     "enlace": "https://es.indeed.com/viewjob?jk=a3c1079689959945",
     "portal": "indeed",
-    "fechaPublicacion": "2026-12-04",
-    "fechaGuardado": "2026-12-07T16:27:26.404Z"
+    "fechaGuardado": "2026-12-07T16:27:26.404Z",
+    "fechaPublicacion": "2026-12-04"
+  },
+  {
+    "id": "4499421816",
+    "titulo": "Sandra Larrinaga Psicología - Logroño y alrededores",
+    "empresa": "Sandra Larrinaga Psicología",
+    "ubicacion": "Remoto",
+    "enlace": "https://www.linkedin.com/jobs/view/4499421816/",
+    "portal": "linkedin",
+    "fechaPublicacion": "2026-12-07",
+    "fechaGuardado": "2026-12-09T18:33:03.069Z"
+  },
+  {
+    "id": "4500241687",
+    "titulo": "Psicóloga/o sanitaria/o",
+    "empresa": "Pons Psicología",
+    "ubicacion": "Madrid",
+    "enlace": "https://www.linkedin.com/jobs/view/4500241687/",
+    "portal": "linkedin",
+    "fechaPublicacion": "2026-12-09",
+    "fechaGuardado": "2026-12-09T18:33:03.069Z"
+  },
+  {
+    "id": "4496917621",
+    "titulo": "técnico/a punto de encuentro familiar (sustitución, baja it)",
+    "empresa": "Asociación Centro Trama",
+    "ubicacion": "No especificada",
+    "enlace": "https://www.linkedin.com/jobs/view/4496917621/",
+    "portal": "linkedin",
+    "fechaPublicacion": "2026-12-06",
+    "fechaGuardado": "2026-12-09T18:33:03.069Z"
+  },
+  {
+    "id": "infojobs:2ebd487cfc4699b5689f2c74e9f5da",
+    "titulo": "Integrador a Social Jornada completa 35h Servicio de",
+    "empresa": "Desconocida",
+    "ubicacion": "Madrid",
+    "enlace": "https://www.infojobs.net/madrid/integrador-social-jornada-completa-35h-servicio-ayuda-domicilio-contrato-practicas/of-i2ebd487cfc4699b5689f2c74e9f5da",
+    "portal": "infojobs",
+    "fechaPublicacion": "2026-12-09",
+    "fechaGuardado": "2026-12-09T18:33:03.069Z"
+  },
+  {
+    "id": "4499255112",
+    "titulo": "Cepae psicólogos - Alcobendas",
+    "empresa": "Cepae Psicólogos",
+    "ubicacion": "Remoto",
+    "enlace": "https://www.linkedin.com/jobs/view/4499255112/",
+    "portal": "linkedin",
+    "fechaPublicacion": "2026-12-07",
+    "fechaGuardado": "2026-12-09T18:33:03.069Z"
+  },
+  {
+    "id": "indeed:9c85d6f2602ed200",
+    "titulo": "Psicóloga jornada completa",
+    "empresa": "Desconocida",
+    "ubicacion": "Madrid",
+    "enlace": "https://es.indeed.com/viewjob?jk=9c85d6f2602ed200",
+    "portal": "indeed",
+    "fechaPublicacion": "2026-12-05",
+    "fechaGuardado": "2026-12-09T18:33:03.069Z"
+  },
+  {
+    "id": "indeed:ed5928ce2a018cf8",
+    "titulo": "Técnico/a de Selección (Junior)",
+    "empresa": "Desconocida",
+    "ubicacion": "Madrid",
+    "enlace": "https://es.indeed.com/viewjob?jk=ed5928ce2a018cf8",
+    "portal": "indeed",
+    "fechaPublicacion": "2026-12-06",
+    "fechaGuardado": "2026-12-09T18:33:03.069Z"
+  },
+  {
+    "id": "4499404999",
+    "titulo": "Consultor/a técnico en Moodle",
+    "empresa": "Afi Global Education",
+    "ubicacion": "Madrid",
+    "enlace": "https://www.linkedin.com/jobs/view/4499404999/",
+    "portal": "linkedin",
+    "fechaPublicacion": "2026-12-07",
+    "fechaGuardado": "2026-12-09T18:33:03.069Z"
+  },
+  {
+    "id": "hacesfalta:280601",
+    "titulo": "Psicólogo/a para pmorvg (baja por maternidad)",
+    "empresa": "Centro Trama, Asociación",
+    "ubicacion": "Madrid",
+    "enlace": "https://www.hacesfalta.org/oportunidades/remuneradas/detalle/psicologoa-para-pmorvg-baja-por-maternidad/280601",
+    "portal": "hacesfalta",
+    "descripcion": "Objetivo Asociación Centro Trama es una Organización no Gubernamental cuyo objetivo básico es la defensa de los derechos humanos y la mejora de la calidad de vida de los colectivos socialmente desfavorecidos. En Asociación Centro Trama, en la gestión de sus Recursos Humanos, buscamos tener la persona adecuada con independencia de cuál sea su origen, sexo, religión y orientación sexual en cada uno de los puestos de trabajo. Integramos la igualdad de trato y oportunidades entre mujeres y hombres como principio de todos los procesos de Recursos Humanos dentro de la organización. En estos momentos seleccionamos un/una psicólogo/a para uno de los Puntos del Observatorio Regional de la Violencia de Género ubicado en Paracuellos de Jarama. OBJETO : El objeto de este contrato es la prestación de actuaciones para la asistencia integral y multidisciplinar a las víctimas de la violencia de género y a sus hijas e hijos y otras personas dependientes, a través del Punto del Observatorio Regional de la Violencia de Género. CONTRATO: Sustitución baja por maternidad. INCORPORACIÓN: 07 de enero de 2027. JORNADA: Completa. HORARIO: Lunes y Miércoles 8h-15h, Martes 9h-18h, Jueves 9h-17:30h y Viernes 8h-14h. LUGAR: Paracuellos de Jarama, Comunidad de Madrid. SALARIO: Según CC Acción e Intervención social, grupo 1. Perfil: Título de grado en Psicología . Formación complementaria de 100h o más en Violencia de Género. Experiencia previa de al menos 1 año en intervención con víctimas de violencia de género. Competencias: Analizar y resolver problemas, Iniciativa y autonomía, Organización y planificación, Fiabilidad técnica y personal, Comunicación interpersonal, Trabajo en equipo, Diplomacia y “saber estar” Nivel: Empleado Tipo de contrato: Jornada completa Duración: Sin especificar Salario: Entre 24.001 y 30.000 € bruto/anual Estudios mínimos: Licenciado Experiencia mínima: Al menos 1 año Fecha de inicio: 07/01/2027 Nº de vacantes: 1",
+    "fechaLimite": "2027-03-01",
+    "fechaGuardado": "2026-12-09T18:33:03.069Z"
   }
 ]
