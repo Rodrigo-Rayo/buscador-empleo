@@ -839,15 +839,15 @@
   },
   "marilyn": {
     "linkedin | sexólogo": {
-      "busquedas": 15,
+      "busquedas": 16,
       "resultados": 3,
       "exclusivas": 2,
       "nuevas": 3
     },
     "linkedin | sexología": {
-      "busquedas": 15,
-      "resultados": 14,
-      "exclusivas": 12,
+      "busquedas": 16,
+      "resultados": 15,
+      "exclusivas": 13,
       "nuevas": 8
     },
     "hacesfalta | sexología": {
@@ -857,16 +857,16 @@
       "nuevas": 0
     },
     "linkedin | terapia sexual": {
-      "busquedas": 15,
-      "resultados": 24,
+      "busquedas": 16,
+      "resultados": 25,
       "exclusivas": 12,
       "nuevas": 14
     },
     "linkedin | salud sexual": {
-      "busquedas": 15,
-      "resultados": 22,
-      "exclusivas": 15,
-      "nuevas": 10
+      "busquedas": 16,
+      "resultados": 23,
+      "exclusivas": 16,
+      "nuevas": 11
     },
     "hacesfalta | VIH": {
       "busquedas": 1,
@@ -881,9 +881,9 @@
       "nuevas": 1
     },
     "linkedin | violencia sexual": {
-      "busquedas": 15,
-      "resultados": 33,
-      "exclusivas": 12,
+      "busquedas": 16,
+      "resultados": 34,
+      "exclusivas": 13,
       "nuevas": 19
     },
     "hacesfalta | violencia sexual": {
@@ -893,22 +893,22 @@
       "nuevas": 0
     },
     "linkedin | violencia de género": {
-      "busquedas": 15,
-      "resultados": 33,
-      "exclusivas": 17,
+      "busquedas": 16,
+      "resultados": 34,
+      "exclusivas": 18,
       "nuevas": 11
     },
     "infojobs | violencia de género": {
-      "busquedas": 15,
-      "resultados": 18,
-      "exclusivas": 18,
+      "busquedas": 16,
+      "resultados": 19,
+      "exclusivas": 19,
       "nuevas": 13
     },
     "indeed | violencia de género": {
-      "busquedas": 15,
-      "resultados": 11,
-      "exclusivas": 10,
-      "nuevas": 9
+      "busquedas": 16,
+      "resultados": 12,
+      "exclusivas": 11,
+      "nuevas": 10
     },
     "hacesfalta | violencia de género": {
       "busquedas": 1,
@@ -917,22 +917,22 @@
       "nuevas": 1
     },
     "linkedin | agente de igualdad": {
-      "busquedas": 15,
-      "resultados": 31,
-      "exclusivas": 31,
+      "busquedas": 16,
+      "resultados": 32,
+      "exclusivas": 32,
       "nuevas": 21
     },
     "linkedin | psicólogo": {
-      "busquedas": 15,
-      "resultados": 33,
-      "exclusivas": 18,
-      "nuevas": 15
+      "busquedas": 16,
+      "resultados": 36,
+      "exclusivas": 20,
+      "nuevas": 16
     },
     "indeed | psicólogo": {
-      "busquedas": 15,
-      "resultados": 26,
-      "exclusivas": 25,
-      "nuevas": 23
+      "busquedas": 16,
+      "resultados": 27,
+      "exclusivas": 26,
+      "nuevas": 24
     },
     "hacesfalta | psicólogo": {
       "busquedas": 1,
@@ -941,40 +941,40 @@
       "nuevas": 3
     },
     "linkedin | técnico de selección": {
-      "busquedas": 15,
-      "resultados": 31,
-      "exclusivas": 28,
+      "busquedas": 16,
+      "resultados": 32,
+      "exclusivas": 29,
       "nuevas": 18
     },
     "infojobs | técnico de selección": {
-      "busquedas": 15,
-      "resultados": 22,
-      "exclusivas": 22,
-      "nuevas": 19
-    },
-    "indeed | técnico de selección": {
-      "busquedas": 15,
-      "resultados": 20,
-      "exclusivas": 20,
-      "nuevas": 16
-    },
-    "linkedin | consultor de selección": {
-      "busquedas": 15,
-      "resultados": 35,
-      "exclusivas": 32,
+      "busquedas": 16,
+      "resultados": 23,
+      "exclusivas": 23,
       "nuevas": 20
     },
+    "indeed | técnico de selección": {
+      "busquedas": 16,
+      "resultados": 21,
+      "exclusivas": 21,
+      "nuevas": 17
+    },
+    "linkedin | consultor de selección": {
+      "busquedas": 16,
+      "resultados": 36,
+      "exclusivas": 33,
+      "nuevas": 21
+    },
     "linkedin | técnico de formación": {
-      "busquedas": 14,
+      "busquedas": 15,
       "resultados": 19,
       "exclusivas": 19,
       "nuevas": 14
     },
     "hacesfalta_madrid | listado": {
-      "busquedas": 14,
-      "resultados": 33,
-      "exclusivas": 33,
-      "nuevas": 32
+      "busquedas": 15,
+      "resultados": 34,
+      "exclusivas": 34,
+      "nuevas": 33
     }
   }
 }
